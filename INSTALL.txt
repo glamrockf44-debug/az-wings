@@ -1,0 +1,44 @@
+AZ Wings 1.0.0 - install guide
+A Zeus mod for Eaglercraft 26.3 (and 26.2) by Azrael.
+
+INSTALL
+1. Open https://eaglercraft.com/play?version=26.3 and click Launch Game.
+2. Drag AZ-Wings-1.0.0.zip onto the game window
+   (or Mods > Import mod > Choose a .zip or .lua file...).
+3. Click Install. The prompt says the mod can "draw with raw WebGL"
+   (for the wings) and "run game commands" (for the gust and no fall damage).
+4. Join a world, press J (or type /wings), and press F5 to see your wings.
+
+KEYS (all work on a Chromebook keyboard; change them in Mods > AZ Wings > Settings)
+  J                 open the AZ Wings menu
+  H                 wings on / off
+  G                 take off / land
+  Double-tap Space  take off
+  Space             flap up (hold it to keep flapping)
+  Shift             dive down faster
+  Ctrl              dash forward (while flying)
+  W A S D           steer while gliding
+  R                 wing gust: a cartoon puff of wind that pushes mobs back
+  F5                see yourself in third person (a game key)
+
+CHAT
+  /wings                       menu
+  /wings on | off              wings out or away
+  /wings color <name>          white, black, red, gold, purple, blue, pink, green, rainbow
+  /wings style <feather|demon> feathered or bat-style wings
+  /wings size <60-160>         wing size in percent
+  /wings fly | land | gust
+  /wings stamina [on|off]      stamina bar
+  /wings nofall [on|off]       no fall damage while wings are out
+  /wings status
+
+TOUCH SCREENS
+Open the pause menu: it has AZ Wings, Wings ON/OFF, Take off and Gust buttons.
+
+GOOD TO KNOW
+- The gust pushing mobs, its small damage, the wind particles and
+  "no fall damage" only work in your own worlds (singleplayer, or a LAN
+  world you host). On servers the wings and the gust swirl still show,
+  but only you can see them, and a server may not allow mod flying.
+- Stamina refills while you stand on the ground.
+- Turning the wings off (H) puts fall damage back to normal.

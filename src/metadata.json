@@ -1,0 +1,14 @@
+{
+  "id": "az-wings",
+  "name": "AZ Wings",
+  "version": "1.0.0",
+  "description": "Big cartoon wings on your back: fly, flap, glide, dash and do a wing gust that pushes mobs back. Feathered or demon style in 9 colors. Press J or type /wings.",
+  "authors": ["Azrael"],
+  "icon": "icon.png",
+  "main": "main.lua",
+  "api": 1,
+  "minecraft": ["26.2", "26.3", "26.*"],
+  "permissions": ["gl", "commands"],
+  "homepage": "https://github.com/glamrockf44-debug/az-wings",
+  "license": "MIT"
+}
